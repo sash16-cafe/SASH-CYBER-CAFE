@@ -1,0 +1,2664 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SASH DIGITAL STUDIO - Professional Web Development & Graphic Design Services by Sashindu N Konara. 4+ years of experience crafting digital experiences in Sri Lanka.">
+    <meta name="keywords" content="Web Developer, Graphic Designer, Sri Lanka, Buttala, Monaragala, Portfolio, Web Design, Digital Studio">
+    <meta name="author" content="Sashindu N Konara">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SASH DIGITAL STUDIO | Web Developer & Graphic Designer">
+    <meta property="og:description" content="Professional Web Development & Graphic Design Services with 4+ years of experience">
+    <meta property="og:url" content="https://sashdigitalstudio.com">
+    
+    <!-- Theme Color for Mobile Browsers -->
+    <meta name="theme-color" content="#0a0a0f" id="themeColor">
+    
+    <title>SASH DIGITAL STUDIO | Sashindu N Konara - Web Developer & Graphic Designer</title>
+    
+    <style>
+        /* ==========================================
+           DYNAMIC COLOR SYSTEM WITH HSL
+           ========================================== */
+        :root {
+            /* Base Hue - Primary Brand Color (Cyan-Blue) */
+            --hue-primary: 190;
+            --hue-secondary: 270; /* Purple complement */
+            --hue-accent: 45;     /* Gold/Orange warm accent */
+            
+            /* Light Mode - Vibrant & Fresh */
+            --primary-h: var(--hue-primary);
+            --primary-s: 90%;
+            --primary-l: 45%;
+            --primary: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+            
+            --secondary-h: var(--hue-secondary);
+            --secondary-s: 80%;
+            --secondary-l: 55%;
+            --secondary: hsl(var(--secondary-h), var(--secondary-s), var(--secondary-l));
+            
+            --accent-h: var(--hue-accent);
+            --accent-s: 95%;
+            --accent-l: 55%;
+            --accent: hsl(var(--accent-h), var(--accent-s), var(--accent-l));
+            
+            /* Background Colors - Dynamic Gradients */
+            --bg-hue: 220;
+            --bg-primary: hsl(var(--bg-hue), 20%, 98%);
+            --bg-secondary: hsl(var(--bg-hue), 25%, 95%);
+            --bg-card: hsl(var(--bg-hue), 20%, 100%);
+            --bg-gradient-1: hsl(var(--primary-h), 70%, 97%);
+            --bg-gradient-2: hsl(var(--secondary-h), 60%, 96%);
+            
+            /* Text Colors */
+            --text-hue: 220;
+            --text-primary: hsl(var(--text-hue), 40%, 15%);
+            --text-secondary: hsl(var(--text-hue), 30%, 40%);
+            --text-muted: hsl(var(--text-hue), 20%, 55%);
+            
+            /* Dynamic Shadows with Color */
+            --shadow-color: var(--primary-h), 50%, 30%;
+            --shadow-sm: 0 2px 8px hsla(var(--shadow-color), 0.08);
+            --shadow-md: 0 4px 20px hsla(var(--shadow-color), 0.12);
+            --shadow-lg: 0 8px 40px hsla(var(--shadow-color), 0.18);
+            --shadow-glow: 0 0 30px hsla(var(--primary-h), 80%, 50%, 0.4);
+            
+            /* Gradients */
+            --gradient-primary: linear-gradient(135deg, 
+                hsl(var(--primary-h), var(--primary-s), var(--primary-l)) 0%, 
+                hsl(var(--secondary-h), var(--secondary-s), var(--secondary-l)) 100%);
+            
+            --gradient-hero: linear-gradient(135deg, 
+                hsl(var(--primary-h), 60%, 97%) 0%, 
+                hsl(var(--secondary-h), 50%, 95%) 50%, 
+                hsl(var(--accent-h), 70%, 96%) 100%);
+            
+            --gradient-text: linear-gradient(135deg, 
+                hsl(var(--primary-h), var(--primary-s), var(--primary-l)), 
+                hsl(var(--secondary-h), var(--secondary-s), var(--secondary-l)),
+                hsl(var(--accent-h), var(--accent-s), var(--accent-l)));
+            
+            /* Borders */
+            --border-color: hsl(var(--primary-h), 30%, 88%);
+            --border-accent: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+            
+            /* Transitions */
+            --transition-speed: 0.4s;
+            --transition-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        /* Dark Mode - Deep & Vibrant Tech Colors */
+        [data-theme="dark"] {
+            /* Shift hues slightly for dark mode drama */
+            --primary-h: 185;
+            --secondary-h: 280;
+            --accent-h: 35;
+            
+            --primary-s: 100%;
+            --primary-l: 55%;
+            --secondary-s: 85%;
+            --secondary-l: 65%;
+            --accent-s: 100%;
+            --accent-l: 60%;
+            
+            /* Dark Backgrounds with subtle color tints */
+            --bg-hue: 230;
+            --bg-primary: hsl(var(--bg-hue), 25%, 8%);
+            --bg-secondary: hsl(var(--bg-hue), 30%, 12%);
+            --bg-card: hsl(var(--bg-hue), 25%, 15%);
+            --bg-gradient-1: hsl(var(--primary-h), 50%, 12%);
+            --bg-gradient-2: hsl(var(--secondary-h), 40%, 10%);
+            
+            /* Light text on dark */
+            --text-primary: hsl(var(--bg-hue), 20%, 95%);
+            --text-secondary: hsl(var(--bg-hue), 25%, 75%);
+            --text-muted: hsl(var(--bg-hue), 20%, 55%);
+            
+            /* Neon-style shadows for dark mode */
+            --shadow-color: var(--primary-h), 100%, 50%;
+            --shadow-sm: 0 2px 8px hsla(var(--shadow-color), 0.3);
+            --shadow-md: 0 4px 20px hsla(var(--shadow-color), 0.4);
+            --shadow-lg: 0 8px 40px hsla(var(--shadow-color), 0.5);
+            --shadow-glow: 0 0 40px hsla(var(--primary-h), 100%, 60%, 0.6);
+            
+            /* Vibrant gradients for dark mode */
+            --gradient-primary: linear-gradient(135deg, 
+                hsl(var(--primary-h), var(--primary-s), var(--primary-l)) 0%, 
+                hsl(var(--secondary-h), var(--secondary-s), var(--secondary-l)) 50%,
+                hsl(var(--accent-h), var(--accent-s), var(--accent-l)) 100%);
+            
+            --gradient-hero: radial-gradient(ellipse at top,
+                hsl(var(--primary-h), 60%, 20%) 0%,
+                hsl(var(--secondary-h), 50%, 15%) 50%,
+                hsl(var(--bg-hue), 30%, 8%) 100%);
+            
+            --border-color: hsl(var(--primary-h), 40%, 25%);
+            --border-accent: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+        }
+
+        /* ==========================================
+           RESET & BASE STYLES
+           ========================================== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            transition: background-color var(--transition-speed) ease, 
+                        color var(--transition-speed) ease;
+        }
+
+        /* Dynamic Selection Color */
+        ::selection {
+            background: var(--primary);
+            color: white;
+            text-shadow: 0 0 10px hsla(var(--primary-h), 100%, 50%, 0.5);
+        }
+
+        /* Custom Scrollbar with Dynamic Colors */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+            border-radius: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, 
+                hsl(var(--primary-h), var(--primary-s), var(--primary-l)),
+                hsl(var(--secondary-h), var(--secondary-s), var(--secondary-l)));
+            border-radius: 6px;
+            border: 2px solid var(--bg-secondary);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, 
+                hsl(var(--primary-h), var(--primary-s), calc(var(--primary-l) + 10%)),
+                hsl(var(--secondary-h), var(--secondary-s), calc(var(--secondary-l) + 10%)));
+        }
+
+        /* ==========================================
+           UTILITY CLASSES
+           ========================================== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section {
+            padding: 5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 1rem;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            background-size: 200% 200%;
+            animation: gradientShift 8s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.875rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all var(--transition-speed) var(--transition-bounce);
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, 
+                transparent, 
+                rgba(255,255,255,0.4), 
+                transparent);
+            transition: left 0.6s;
+            z-index: -1;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-secondary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: var(--primary);
+            transition: width var(--transition-speed) ease;
+            z-index: -1;
+        }
+
+        .btn-secondary:hover {
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .btn-secondary:hover::before {
+            width: 100%;
+        }
+
+        /* ==========================================
+           NAVIGATION WITH DYNAMIC COLORS
+           ========================================== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: hsla(var(--bg-hue), 25%, var(--bg-l, 98%), 0.85);
+            backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid var(--border-color);
+            transition: all var(--transition-speed) ease;
+        }
+
+        [data-theme="dark"] .navbar {
+            --bg-l: 8%;
+            background: hsla(var(--bg-hue), 25%, var(--bg-l), 0.85);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            position: relative;
+        }
+
+        .logo::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-primary);
+            transition: width var(--transition-speed) ease;
+            border-radius: 2px;
+        }
+
+        .logo:hover::after {
+            width: 100%;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all var(--transition-speed) ease;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+            text-shadow: 0 0 20px hsla(var(--primary-h), 100%, 50%, 0.5);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-primary);
+            transition: width var(--transition-speed) ease;
+            border-radius: 2px;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Dynamic Theme Toggle */
+        .theme-toggle {
+            background: linear-gradient(135deg, 
+                hsl(var(--primary-h), 30%, 90%), 
+                hsl(var(--secondary-h), 30%, 90%));
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            border-radius: 50px;
+            padding: 0.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            position: relative;
+            transition: all var(--transition-speed) ease;
+            overflow: hidden;
+        }
+
+        [data-theme="dark"] .theme-toggle {
+            background: linear-gradient(135deg, 
+                hsl(var(--primary-h), 40%, 20%), 
+                hsl(var(--secondary-h), 40%, 20%));
+            border-color: hsl(var(--primary-h), 50%, 40%);
+            box-shadow: 0 0 15px hsla(var(--primary-h), 100%, 50%, 0.3);
+        }
+
+        .theme-toggle:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .theme-icon {
+            width: 24px;
+            height: 24px;
+            transition: transform var(--transition-speed) var(--transition-bounce);
+        }
+
+        .theme-toggle:hover .theme-icon {
+            transform: rotate(360deg);
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: var(--gradient-primary);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .mobile-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: var(--shadow-glow);
+        }
+
+        /* ==========================================
+           HERO SECTION WITH DYNAMIC GRADIENTS
+           ========================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            background: var(--gradient-hero);
+        }
+
+        /* Animated Mesh Gradient Background */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            right: -50%;
+            bottom: -50%;
+            background: 
+                radial-gradient(circle at 20% 80%, hsla(var(--primary-h), 80%, 60%, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, hsla(var(--secondary-h), 80%, 60%, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, hsla(var(--accent-h), 80%, 60%, 0.1) 0%, transparent 40%);
+            animation: meshMove 20s ease infinite;
+            z-index: 0;
+        }
+
+        @keyframes meshMove {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            33% { transform: translate(30px, -30px) rotate(120deg); }
+            66% { transform: translate(-20px, 20px) rotate(240deg); }
+        }
+
+        /* Dynamic Grid Overlay */
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                linear-gradient(hsla(var(--primary-h), 50%, 50%, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, hsla(var(--primary-h), 50%, 50%, 0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            animation: gridPulse 4s ease-in-out infinite;
+        }
+
+        @keyframes gridPulse {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 1;
+            padding: 2rem;
+            max-width: 900px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: hsla(var(--primary-h), 80%, 50%, 0.15);
+            border: 1px solid hsla(var(--primary-h), 80%, 50%, 0.3);
+            border-radius: 50px;
+            color: var(--primary);
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 15px hsla(var(--primary-h), 100%, 50%, 0.2);
+        }
+
+        .hero-badge::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: hsl(var(--accent-h), 100%, 50%);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+            box-shadow: 0 0 10px hsl(var(--accent-h), 100%, 50%);
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease 0.2s both;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-title span {
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            background-size: 200% auto;
+            animation: textShine 5s linear infinite;
+            position: relative;
+        }
+
+        @keyframes textShine {
+            to { background-position: 200% center; }
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 3vw, 1.5rem);
+            color: var(--text-secondary);
+            margin-bottom: 2.5rem;
+            animation: fadeInUp 0.8s ease 0.4s both;
+            font-weight: 400;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Floating Shapes with Dynamic Colors */
+        .floating-shapes {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .shape {
+            position: absolute;
+            opacity: 0.6;
+            filter: blur(40px);
+            animation: float 20s infinite ease-in-out;
+        }
+
+        .shape:nth-child(1) {
+            top: 20%;
+            left: 10%;
+            width: 300px;
+            height: 300px;
+            background: hsla(var(--primary-h), 80%, 60%, 0.3);
+            border-radius: 50%;
+            animation-delay: 0s;
+        }
+
+        .shape:nth-child(2) {
+            top: 60%;
+            right: 10%;
+            width: 400px;
+            height: 400px;
+            background: hsla(var(--secondary-h), 80%, 60%, 0.25);
+            border-radius: 50%;
+            animation-delay: 5s;
+        }
+
+        .shape:nth-child(3) {
+            bottom: 20%;
+            left: 30%;
+            width: 250px;
+            height: 250px;
+            background: hsla(var(--accent-h), 90%, 60%, 0.2);
+            clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+            animation-delay: 10s;
+        }
+
+        @keyframes float {
+            0%, 100% { 
+                transform: translateY(0) rotate(0deg) scale(1); 
+            }
+            33% { 
+                transform: translateY(-30px) rotate(120deg) scale(1.1); 
+            }
+            66% { 
+                transform: translateY(30px) rotate(240deg) scale(0.9); 
+            }
+        }
+
+        /* ==========================================
+           ABOUT SECTION WITH COLORFUL ELEMENTS
+           ========================================== */
+        .about {
+            background: linear-gradient(180deg, 
+                var(--bg-secondary) 0%, 
+                hsla(var(--primary-h), 30%, 96%, 0.5) 50%,
+                var(--bg-secondary) 100%);
+        }
+
+        [data-theme="dark"] .about {
+            background: linear-gradient(180deg, 
+                var(--bg-secondary) 0%, 
+                hsla(var(--primary-h), 40%, 15%, 0.5) 50%,
+                var(--bg-secondary) 100%);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-content h3 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .about-text {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--bg-card);
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            transition: all var(--transition-speed) var(--transition-bounce);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-primary);
+            transform: scaleX(0);
+            transition: transform var(--transition-speed) ease;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: hsl(var(--primary-h), 50%, 70%);
+        }
+
+        [data-theme="dark"] .stat-item:hover {
+            border-color: hsl(var(--primary-h), 80%, 50%);
+            box-shadow: 0 10px 40px hsla(var(--primary-h), 100%, 50%, 0.2);
+        }
+
+        .stat-item:hover::before {
+            transform: scaleX(1);
+        }
+
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .about-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .code-block {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2.5rem;
+            font-family: 'Fira Code', 'Courier New', monospace;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .code-block::before {
+            content: '● ● ●';
+            color: hsl(var(--primary-h), 70%, 60%);
+            position: absolute;
+            top: 1.2rem;
+            left: 1.5rem;
+            letter-spacing: 0.5rem;
+            font-size: 0.8rem;
+        }
+
+        .code-content {
+            margin-top: 2rem;
+            color: var(--text-secondary);
+            line-height: 2;
+            font-size: 0.95rem;
+        }
+
+        .code-line {
+            display: block;
+            margin: 0.5rem 0;
+        }
+
+        .code-keyword { 
+            color: hsl(var(--secondary-h), 80%, 55%); 
+            font-weight: 600;
+        }
+        .code-string { 
+            color: hsl(140, 70%, 45%); 
+        }
+        .code-comment { 
+            color: var(--text-muted); 
+            font-style: italic;
+        }
+        .code-function {
+            color: hsl(var(--accent-h), 90%, 50%);
+            font-weight: 600;
+        }
+
+        /* ==========================================
+           SERVICES WITH COLORFUL CARDS
+           ========================================== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 2.5rem;
+            transition: all var(--transition-speed) var(--transition-bounce);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, 
+                hsla(var(--primary-h), 80%, 60%, 0.1) 0%, 
+                hsla(var(--secondary-h), 80%, 60%, 0.1) 100%);
+            opacity: 0;
+            transition: opacity var(--transition-speed) ease;
+            z-index: -1;
+        }
+
+        .service-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-primary);
+            transform: scaleX(0);
+            transition: transform var(--transition-speed) ease;
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        .service-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: var(--shadow-lg);
+            border-color: hsl(var(--primary-h), 60%, 70%);
+        }
+
+        [data-theme="dark"] .service-card:hover {
+            border-color: hsl(var(--primary-h), 80%, 50%);
+            box-shadow: 0 20px 60px hsla(var(--primary-h), 100%, 50%, 0.15);
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient-primary);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            color: white;
+            box-shadow: 0 10px 30px hsla(var(--primary-h), 80%, 50%, 0.3);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 15px 40px hsla(var(--primary-h), 100%, 50%, 0.4);
+        }
+
+        .service-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+
+        .service-desc {
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ==========================================
+           PRICING WITH VIBRANT CARDS
+           ========================================== */
+        .pricing {
+            background: linear-gradient(135deg, 
+                hsla(var(--secondary-h), 40%, 96%, 0.8) 0%, 
+                hsla(var(--primary-h), 40%, 97%, 0.8) 100%);
+        }
+
+        [data-theme="dark"] .pricing {
+            background: linear-gradient(135deg, 
+                hsla(var(--secondary-h), 30%, 12%, 0.8) 0%, 
+                hsla(var(--primary-h), 30%, 10%, 0.8) 100%);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 2.5rem;
+            position: relative;
+            transition: all var(--transition-speed) var(--transition-bounce);
+            overflow: hidden;
+        }
+
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, 
+                hsla(var(--primary-h), 80%, 60%, 0.1) 0%, 
+                transparent 70%);
+            opacity: 0;
+            transition: opacity var(--transition-speed) ease;
+        }
+
+        .pricing-card:hover::before {
+            opacity: 1;
+        }
+
+        .pricing-card.featured {
+            border-color: hsl(var(--primary-h), 80%, 60%);
+            box-shadow: 0 0 40px hsla(var(--primary-h), 100%, 50%, 0.3);
+            transform: scale(1.05);
+            z-index: 2;
+        }
+
+        [data-theme="dark"] .pricing-card.featured {
+            box-shadow: 0 0 60px hsla(var(--primary-h), 100%, 50%, 0.4);
+            border-color: hsl(var(--primary-h), 100%, 60%);
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-primary);
+            color: white;
+            padding: 0.6rem 2rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 700;
+            box-shadow: 0 4px 15px hsla(var(--primary-h), 100%, 50%, 0.4);
+            z-index: 3;
+        }
+
+        .pricing-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .pricing-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .pricing-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .pricing-price {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, 
+                hsla(var(--primary-h), 30%, 95%, 0.5) 0%, 
+                hsla(var(--secondary-h), 30%, 95%, 0.5) 100%);
+            border-radius: 16px;
+            border: 1px solid hsla(var(--primary-h), 50%, 80%, 0.3);
+        }
+
+        [data-theme="dark"] .pricing-price {
+            background: linear-gradient(135deg, 
+                hsla(var(--primary-h), 40%, 20%, 0.5) 0%, 
+                hsla(var(--secondary-h), 40%, 18%, 0.5) 100%);
+            border-color: hsla(var(--primary-h), 80%, 50%, 0.3);
+        }
+
+        .price-range {
+            font-size: 3rem;
+            font-weight: 800;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .price-currency {
+            font-size: 1.8rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .pricing-features li {
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .pricing-features li:hover {
+            color: var(--text-primary);
+            padding-left: 0.5rem;
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            color: hsl(140, 70%, 45%);
+            font-weight: bold;
+            font-size: 1.2rem;
+            width: 24px;
+            height: 24px;
+            background: hsla(140, 70%, 45%, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .pricing-card.featured:hover {
+            transform: scale(1.05) translateY(-10px);
+            box-shadow: 0 20px 60px hsla(var(--primary-h), 100%, 50%, 0.25);
+        }
+
+        /* ==========================================
+           PORTFOLIO WITH COLORFUL OVERLAYS
+           ========================================== */
+        .portfolio-filter {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 2rem;
+            border: 2px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all var(--transition-speed) var(--transition-bounce);
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .filter-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: var(--gradient-primary);
+            transition: width var(--transition-speed) ease;
+            z-index: -1;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            color: white;
+            border-color: transparent;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px hsla(var(--primary-h), 80%, 50%, 0.3);
+        }
+
+        .filter-btn:hover::before,
+        .filter-btn.active::before {
+            width: 100%;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            aspect-ratio: 16/10;
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px hsla(var(--primary-h), 50%, 30%, 0.3);
+        }
+
+        [data-theme="dark"] .portfolio-item:hover {
+            box-shadow: 0 20px 50px hsla(var(--primary-h), 100%, 50%, 0.25);
+        }
+
+        .portfolio-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, 
+                hsla(var(--bg-hue), 80%, 5%, 0.95) 0%, 
+                hsla(var(--primary-h), 80%, 20%, 0.8) 50%, 
+                transparent 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 2rem;
+            opacity: 0;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-item:hover .portfolio-image {
+            transform: scale(1.15);
+        }
+
+        .portfolio-category {
+            color: hsl(var(--accent-h), 100%, 60%);
+            font-size: 0.875rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        .portfolio-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: white;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        /* ==========================================
+           TESTIMONIALS WITH COLOR ACCENTS
+           ========================================== */
+        .testimonials {
+            background: linear-gradient(180deg, 
+                var(--bg-secondary) 0%, 
+                hsla(var(--secondary-h), 30%, 96%, 0.5) 50%,
+                var(--bg-secondary) 100%);
+        }
+
+        [data-theme="dark"] .testimonials {
+            background: linear-gradient(180deg, 
+                var(--bg-secondary) 0%, 
+                hsla(var(--secondary-h), 30%, 15%, 0.5) 50%,
+                var(--bg-secondary) 100%);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 2.5rem;
+            position: relative;
+            transition: all var(--transition-speed) var(--transition-bounce);
+            overflow: hidden;
+        }
+
+        .testimonial-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, 
+                hsla(var(--primary-h), 80%, 60%, 0.1) 0%, 
+                transparent 70%);
+            opacity: 0;
+            transition: opacity var(--transition-speed) ease;
+        }
+
+        .testimonial-card:hover::before {
+            opacity: 1;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-color: hsl(var(--primary-h), 60%, 80%);
+        }
+
+        [data-theme="dark"] .testimonial-card:hover {
+            border-color: hsl(var(--primary-h), 80%, 50%);
+            box-shadow: 0 15px 50px hsla(var(--primary-h), 100%, 50%, 0.15);
+        }
+
+        .testimonial-quote {
+            font-size: 4rem;
+            color: hsl(var(--primary-h), 80%, 60%);
+            opacity: 0.3;
+            position: absolute;
+            top: 1rem;
+            left: 1.5rem;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+
+        .testimonial-text {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.3rem;
+            box-shadow: 0 5px 20px hsla(var(--primary-h), 80%, 50%, 0.3);
+        }
+
+        .author-info h4 {
+            color: var(--text-primary);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .author-info p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .stars {
+            color: hsl(var(--accent-h), 100%, 55%);
+            margin-top: 0.25rem;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+
+        /* ==========================================
+           CONTACT WITH DYNAMIC STYLING
+           ========================================== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h3 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .contact-desc {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.25rem;
+            padding: 1rem;
+            border-radius: 16px;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .contact-item:hover {
+            background: hsla(var(--primary-h), 30%, 95%, 0.5);
+            transform: translateX(10px);
+        }
+
+        [data-theme="dark"] .contact-item:hover {
+            background: hsla(var(--primary-h), 40%, 20%, 0.3);
+        }
+
+        .contact-icon {
+            width: 55px;
+            height: 55px;
+            background: var(--gradient-primary);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            box-shadow: 0 5px 20px hsla(var(--primary-h), 80%, 50%, 0.3);
+            transition: all var(--transition-speed) ease;
+        }
+
+        .contact-item:hover .contact-icon {
+            transform: scale(1.1) rotate(10deg);
+            box-shadow: 0 8px 25px hsla(var(--primary-h), 100%, 50%, 0.4);
+        }
+
+        .contact-text h4 {
+            color: var(--text-primary);
+            margin-bottom: 0.25rem;
+            font-weight: 600;
+        }
+
+        .contact-text a,
+        .contact-text p {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color var(--transition-speed) ease;
+            font-size: 1.05rem;
+        }
+
+        .contact-text a:hover {
+            color: var(--primary);
+            text-shadow: 0 0 10px hsla(var(--primary-h), 100%, 50%, 0.3);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2.5rem;
+        }
+
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: var(--bg-card);
+            border: 2px solid var(--border-color);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all var(--transition-speed) var(--transition-bounce);
+            font-size: 1.3rem;
+            font-weight: 700;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .social-link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            opacity: 0;
+            transition: opacity var(--transition-speed) ease;
+            z-index: -1;
+        }
+
+        .social-link:hover {
+            color: white;
+            border-color: transparent;
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 10px 30px hsla(var(--primary-h), 80%, 50%, 0.4);
+        }
+
+        .social-link:hover::before {
+            opacity: 1;
+        }
+
+        .contact-form {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-form::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-primary);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 1rem 1.25rem;
+            background: var(--bg-secondary);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: hsl(var(--primary-h), 80%, 60%);
+            box-shadow: 0 0 0 4px hsla(var(--primary-h), 80%, 60%, 0.15);
+            background: var(--bg-card);
+        }
+
+        [data-theme="dark"] .form-input:focus,
+        [data-theme="dark"] .form-textarea:focus {
+            box-shadow: 0 0 0 4px hsla(var(--primary-h), 100%, 50%, 0.2),
+                        0 0 20px hsla(var(--primary-h), 100%, 50%, 0.1);
+        }
+
+        .form-textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        /* ==========================================
+           FOOTER WITH GRADIENT
+           ========================================== */
+        .footer {
+            background: linear-gradient(135deg, 
+                var(--bg-secondary) 0%, 
+                hsla(var(--primary-h), 30%, 94%, 0.8) 100%);
+            border-top: 1px solid var(--border-color);
+            padding: 4rem 0 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-theme="dark"] .footer {
+            background: linear-gradient(135deg, 
+                var(--bg-secondary) 0%, 
+                hsla(var(--primary-h), 30%, 12%, 0.8) 100%);
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 3px;
+            background: var(--gradient-primary);
+            border-radius: 0 0 3px 3px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .footer-text {
+            color: var(--text-muted);
+            max-width: 500px;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all var(--transition-speed) ease;
+            position: relative;
+        }
+
+        .footer-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-primary);
+            transition: width var(--transition-speed) ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .footer-links a:hover::after {
+            width: 100%;
+        }
+
+        /* ==========================================
+           RESPONSIVE DESIGN
+           ========================================== */
+        @media (max-width: 968px) {
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .stats {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+
+            .pricing-card.featured:hover {
+                transform: scale(1) translateY(-10px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: hsla(var(--bg-hue), 25%, var(--bg-l, 98%), 0.98);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                border-bottom: 1px solid var(--border-color);
+                transform: translateY(-150%);
+                transition: transform var(--transition-speed) ease;
+                backdrop-filter: blur(20px);
+            }
+
+            [data-theme="dark"] .nav-menu {
+                --bg-l: 8%;
+                background: hsla(var(--bg-hue), 25%, var(--bg-l), 0.98);
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section {
+                padding: 3rem 0;
+            }
+
+            .service-card,
+            .pricing-card,
+            .testimonial-card {
+                padding: 1.5rem;
+            }
+
+            .portfolio-filter {
+                gap: 0.5rem;
+            }
+
+            .filter-btn {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.875rem;
+            }
+        }
+
+        /* ==========================================
+           ACCESSIBILITY
+           ========================================== */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+
+        :focus-visible {
+            outline: 3px solid hsl(var(--primary-h), 80%, 60%);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
+        /* ==========================================
+           LOADING ANIMATION WITH BRAND COLORS
+           ========================================== */
+        .page-loader {
+            position: fixed;
+            inset: 0;
+            background: var(--bg-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        .page-loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 4px solid var(--border-color);
+            border-top-color: transparent;
+            border-radius: 50%;
+            position: relative;
+            animation: spin 1s linear infinite;
+        }
+
+        .loader::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            right: -4px;
+            bottom: -4px;
+            border-radius: 50%;
+            background: conic-gradient(
+                from 0deg,
+                transparent 0%,
+                hsl(var(--primary-h), 100%, 60%) 25%,
+                hsl(var(--secondary-h), 100%, 60%) 50%,
+                hsl(var(--accent-h), 100%, 60%) 75%,
+                transparent 100%
+            );
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            padding: 4px;
+            animation: spin 2s linear infinite reverse;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Rainbow Border Animation for Featured Elements */
+        @keyframes rainbow {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .rainbow-border {
+            position: relative;
+        }
+
+        .rainbow-border::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            background: linear-gradient(45deg, 
+                hsl(0, 100%, 60%), 
+                hsl(60, 100%, 60%), 
+                hsl(120, 100%, 60%), 
+                hsl(180, 100%, 60%), 
+                hsl(240, 100%, 60%), 
+                hsl(300, 100%, 60%));
+            border-radius: inherit;
+            z-index: -1;
+            animation: rainbow 6s linear infinite;
+            opacity: 0;
+            transition: opacity var(--transition-speed) ease;
+        }
+
+        .rainbow-border:hover::before {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="SASH DIGITAL STUDIO Home">
+                <span>&lt;/&gt;</span>
+                SASH DIGITAL
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <span class="theme-icon" id="themeIcon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+            
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+                ☰
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">Available for Projects</div>
+            <h1 class="hero-title">
+                Hi, I'm <span>Sashindu N Konara</span>
+            </h1>
+            <p class="hero-subtitle">
+                Web Developer & Graphic Designer crafting digital experiences that inspire
+            </p>
+            <div class="hero-cta">
+                <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">Passionate about creating meaningful digital experiences</p>
+            
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>4+ Years of Professional Excellence</h3>
+                    <p class="about-text">
+                        I'm Sashindu N Konara, the founder of SASH DIGITAL STUDIO based in Buttala, Sri Lanka. 
+                        With over 4 years of professional experience in web development and graphic design, 
+                        I specialize in creating modern, responsive websites and compelling visual identities 
+                        that help businesses stand out in the digital landscape.
+                    </p>
+                    <p class="about-text">
+                        My approach combines technical expertise with creative innovation, ensuring every 
+                        project not only looks stunning but also performs exceptionally. From small business 
+                        websites to complex company portals, I deliver solutions tailored to your unique needs.
+                    </p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="code-block">
+                        <div class="code-content">
+                            <span class="code-comment">// About Sashindu</span><br>
+                            <span class="code-keyword">const</span> <span class="code-function">developer</span> = {<br>
+                            &nbsp;&nbsp;name: <span class="code-string">"Sashindu N Konara"</span>,<br>
+                            &nbsp;&nbsp;title: <span class="code-string">"Full Stack Developer"</span>,<br>
+                            &nbsp;&nbsp;location: <span class="code-string">"Buttala, Sri Lanka"</span>,<br>
+                            &nbsp;&nbsp;experience: <span class="code-string">"4+ years"</span>,<br>
+                            &nbsp;&nbsp;passion: <span class="code-string">"Creating digital art"</span>,<br>
+                            &nbsp;&nbsp;available: <span class="code-keyword">true</span><br>
+                            };
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <p class="section-subtitle">Comprehensive digital solutions for your business</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-desc">
+                        Custom websites built with modern technologies. Responsive, fast, and SEO-optimized 
+                        for maximum performance and user engagement.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">Graphic Design</h3>
+                    <p class="service-desc">
+                        Stunning visuals that communicate your brand message. From logos to marketing 
+                        materials, I create designs that leave lasting impressions.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-desc">
+                        User-centered design that combines aesthetics with functionality. Creating 
+                        intuitive interfaces that enhance user experience and drive conversions.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🛒</div>
+                    <h3 class="service-title">E-Commerce Solutions</h3>
+                    <p class="service-desc">
+                        Complete online store setup with payment integration, inventory management, 
+                        and optimized checkout experiences to boost your sales.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3 class="service-title">SEO Optimization</h3>
+                    <p class="service-desc">
+                        Improve your search engine rankings and visibility. Technical SEO, content 
+                        strategy, and performance optimization for organic growth.
+                    </p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3 class="service-title">Website Maintenance</h3>
+                    <p class="service-desc">
+                        Keep your website secure, updated, and running smoothly. Regular backups, 
+                        security monitoring, and content updates included.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing Plans</h2>
+            <p class="section-subtitle">Transparent pricing for every business size</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Portfolio Website</h3>
+                        <p class="pricing-desc">Perfect for individuals & creatives</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-range">50-75</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Single Page Design</li>
+                        <li>Mobile Responsive</li>
+                        <li>Contact Form Integration</li>
+                        <li>Social Media Links</li>
+                        <li>Basic SEO Setup</li>
+                        <li>1 Week Delivery</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary" style="width: 100%; justify-content: center;">Get Started</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Small Business</h3>
+                        <p class="pricing-desc">Ideal for local businesses</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-range">100-200</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Up to 5 Pages</li>
+                        <li>Custom Design</li>
+                        <li>Google Maps Integration</li>
+                        <li>WhatsApp Chat Button</li>
+                        <li>Advanced SEO</li>
+                        <li>2 Weeks Delivery</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary" style="width: 100%; justify-content: center;">Get Started</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">PVT Company</h3>
+                        <p class="pricing-desc">Complete business solution</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-range">200-350</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Up to 10 Pages</li>
+                        <li>Premium UI/UX Design</li>
+                        <li>Content Management System</li>
+                        <li>Speed Optimization</li>
+                        <li>Security Features</li>
+                        <li>3 Weeks Delivery</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="width: 100%; justify-content: center;">Get Started</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Foreign Company</h3>
+                        <p class="pricing-desc">Enterprise-grade solution</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">$</span>
+                        <span class="price-range">250-500</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Unlimited Pages</li>
+                        <li>Custom Functionality</li>
+                        <li>Multi-language Support</li>
+                        <li>Advanced Security</li>
+                        <li>Priority Support</li>
+                        <li>4-6 Weeks Delivery</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary" style="width: 100%; justify-content: center;">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <p class="section-subtitle">Recent projects showcasing my expertise</p>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+            </div>
+            
+            <div class="portfolio-grid" id="portfolioGrid">
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop" alt="E-Commerce Website" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Web Design</span>
+                        <h3 class="portfolio-title">Modern E-Commerce Platform</h3>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="graphic">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800&h=500&fit=crop" alt="Brand Identity" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Graphic Design</span>
+                        <h3 class="portfolio-title">Corporate Brand Identity</h3>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1517292987719-0369a794ec0f?w=800&h=500&fit=crop" alt="Portfolio Website" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Web Design</span>
+                        <h3 class="portfolio-title">Creative Portfolio Site</h3>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="branding">
+                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&h=500&fit=crop" alt="Brand Design" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Branding</span>
+                        <h3 class="portfolio-title">Startup Brand Package</h3>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&h=500&fit=crop" alt="Business Website" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Web Design</span>
+                        <h3 class="portfolio-title">Corporate Business Site</h3>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="graphic">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=500&fit=crop" alt="Marketing Materials" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Graphic Design</span>
+                        <h3 class="portfolio-title">Marketing Collateral</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimonials</h2>
+            <p class="section-subtitle">What clients say about working with me</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">
+                        Sashindu delivered an outstanding website for my business. His attention to detail 
+                        and understanding of modern design trends resulted in a site that perfectly 
+                        represents our brand. Highly recommended!
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div class="author-info">
+                            <h4>Ruwan Kumara</h4>
+                            <p>Business Owner, Colombo</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">
+                        Working with SASH DIGITAL STUDIO was a game-changer for our online presence. 
+                        The website is fast, beautiful, and has significantly increased our customer 
+                        inquiries. Professional service from start to finish.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SP</div>
+                        <div class="author-info">
+                            <h4>Samantha Perera</h4>
+                            <p>Marketing Director, Kandy</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">
+                        The graphic design work exceeded our expectations. Sashindu has a unique ability 
+                        to translate ideas into visual masterpieces. Our new branding has received 
+                        countless compliments from customers.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AN</div>
+                        <div class="author-info">
+                            <h4>Amal Nishantha</h4>
+                            <p>Restaurant Owner, Galle</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's discuss your next project</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p class="contact-desc">
+                        Ready to start your project? I'm here to help bring your vision to life. 
+                        Reach out through any of the channels below or fill out the form.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-text">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/94722075473" target="_blank">+94 72 207 5473</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:contact@sashdigitalstudio.com">contact@sashdigitalstudio.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Buttala, Monaragala District,<br>Uva Province, Sri Lanka</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/sashstudio10" target="_blank" class="social-link" aria-label="Facebook">
+                            f
+                        </a>
+                        <a href="https://www.linkedin.com/in/sashindu-n-konara-a6312a3b1" target="_blank" class="social-link" aria-label="LinkedIn">
+                            in
+                        </a>
+                        <a href="https://www.instagram.com/sashi_digital_studio" target="_blank" class="social-link" aria-label="Instagram">
+                            📷
+                        </a>
+                        <a href="https://wa.me/94722075473" target="_blank" class="social-link" aria-label="WhatsApp">
+                            💬
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label class="form-label" for="name">Your Name</label>
+                        <input type="text" id="name" class="form-input" required placeholder="John Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email Address</label>
+                        <input type="email" id="email" class="form-input" required placeholder="john@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="service">Service Interested In</label>
+                        <select id="service" class="form-input">
+                            <option>Portfolio Website ($50-75)</option>
+                            <option>Small Business Website ($100-200)</option>
+                            <option>PVT Company Website ($200-350)</option>
+                            <option>Foreign Company Website ($250-500)</option>
+                            <option>Graphic Design</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">Your Message</label>
+                        <textarea id="message" class="form-textarea" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">SASH DIGITAL STUDIO</div>
+                <p class="footer-text">Crafting digital experiences with passion & precision</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <p class="footer-text" style="margin-top: 1rem;">
+                    © 2024 SASH DIGITAL STUDIO. All rights reserved. | Sashindu N Konara
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ==========================================
+        // DYNAMIC THEME TOGGLE WITH COLOR TRANSITIONS
+        // ==========================================
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const html = document.documentElement;
+        const themeColor = document.getElementById('themeColor');
+        
+        // Check for saved theme preference or default to dark
+        const currentTheme = localStorage.getItem('theme') || 'dark';
+        html.setAttribute('data-theme', currentTheme);
+        updateThemeIcon(currentTheme);
+        updateMetaThemeColor(currentTheme);
+        
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            // Add transition class for smooth color changes
+            document.body.style.transition = 'all 0.5s ease';
+            
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeIcon(newTheme);
+            updateMetaThemeColor(newTheme);
+            
+            // Animate theme toggle button
+            themeToggle.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                themeToggle.style.transform = 'scale(1)';
+            }, 150);
+        });
+        
+        function updateThemeIcon(theme) {
+            themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+            themeIcon.style.transform = 'rotate(360deg)';
+            setTimeout(() => {
+                themeIcon.style.transform = 'rotate(0deg)';
+            }, 500);
+        }
+        
+        function updateMetaThemeColor(theme) {
+            // Update mobile browser theme color
+            if (theme === 'dark') {
+                themeColor.setAttribute('content', '#0a0a12');
+            } else {
+                themeColor.setAttribute('content', '#f8fafc');
+            }
+        }
+        
+        // ==========================================
+        // MOBILE NAVIGATION
+        // ==========================================
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileToggle.textContent = navMenu.classList.contains('active') ? '✕' : '☰';
+            mobileToggle.style.transform = 'rotate(180deg)';
+            setTimeout(() => {
+                mobileToggle.style.transform = 'rotate(0deg)';
+            }, 300);
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileToggle.textContent = '☰';
+            });
+        });
+        
+        // ==========================================
+        // NAVBAR SCROLL EFFECT WITH DYNAMIC SHADOWS
+        // ==========================================
+        const navbar = document.getElementById('navbar');
+        let lastScroll = 0;
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                navbar.style.boxShadow = '0 4px 30px hsla(var(--primary-h), 80%, 50%, 0.15)';
+                navbar.style.background = 'hsla(var(--bg-hue), 25%, var(--bg-l, 98%), 0.95)';
+            } else {
+                navbar.style.boxShadow = 'none';
+                navbar.style.background = 'hsla(var(--bg-hue), 25%, var(--bg-l, 98%), 0.85)';
+            }
+            
+            lastScroll = currentScroll;
+        });
+        
+        // ==========================================
+        // PORTFOLIO FILTERING
+        // ==========================================
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                portfolioItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    
+                    if (filter === 'all' || category === filter) {
+                        item.style.display = 'block';
+                        item.style.animation = 'fadeInUp 0.6s ease';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // ==========================================
+        // SMOOTH SCROLLING FOR ANCHOR LINKS
+        // ==========================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // ==========================================
+        // CONTACT FORM HANDLING
+        // ==========================================
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                service: document.getElementById('service').value,
+                message: document.getElementById('message').value
+            };
+            
+            // Show success message with dynamic styling
+            showNotification(`Thank you ${formData.name}! Your message has been received. I'll get back to you soon.`);
+            
+            // Reset form
+            contactForm.reset();
+        });
+        
+        function showNotification(message) {
+            // Create notification element
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 20px;
+                background: var(--gradient-primary);
+                color: white;
+                padding: 1.5rem 2rem;
+                border-radius: 16px;
+                box-shadow: var(--shadow-lg);
+                z-index: 10000;
+                font-weight: 600;
+                max-width: 400px;
+                transform: translateX(500px);
+                transition: transform 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            `;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            // Animate in
+            setTimeout(() => {
+                notification.style.transform = 'translateX(0)';
+            }, 100);
+            
+            // Remove after 5 seconds
+            setTimeout(() => {
+                notification.style.transform = 'translateX(500px)';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 500);
+            }, 5000);
+        }
+        
+        // ==========================================
+        // INTERSECTION OBSERVER FOR ANIMATIONS
+        // ==========================================
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe elements for animation
+        document.querySelectorAll('.service-card, .pricing-card, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(40px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55)';
+            observer.observe(el);
+        });
+        
+        // ==========================================
+        // PAGE LOADER
+        // ==========================================
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('pageLoader');
+            setTimeout(() => {
+                loader.classList.add('hidden');
+            }, 800);
+        });
+        
+        // ==========================================
+        // STATS COUNTER ANIMATION WITH COLOR EFFECT
+        // ==========================================
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-number');
+            
+            stats.forEach(stat => {
+                const target = parseInt(stat.textContent);
+                let current = 0;
+                const increment = target / 60;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        stat.textContent = target + (stat.textContent.includes('+') ? '+' : '');
+                        stat.style.transform = 'scale(1.2)';
+                        setTimeout(() => {
+                            stat.style.transform = 'scale(1)';
+                        }, 300);
+                        clearInterval(timer);
+                    } else {
+                        stat.textContent = Math.floor(current) + (stat.textContent.includes('+') ? '+' : '');
+                    }
+                }, 25);
+            });
+        }
+        
+        // Trigger stats animation when about section is visible
+        const aboutSection = document.getElementById('about');
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateStats();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        statsObserver.observe(aboutSection);
+        
+        // ==========================================
+        // DYNAMIC COLOR SHIFT ON MOUSE MOVE (Subtle Effect)
+        // ==========================================
+        let mouseX = 0;
+        let mouseY = 0;
+        let isMoving = false;
+        
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX / window.innerWidth;
+            mouseY = e.clientY / window.innerHeight;
+            
+            if (!isMoving) {
+                isMoving = true;
+                requestAnimationFrame(updateColors);
+            }
+        });
+        
+        function updateColors() {
+            // Subtly shift primary hue based on mouse position
+            const hueShift = Math.floor(mouseX * 20 - 10); // -10 to +10 degrees
+            const currentHue = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hue-primary'));
+            
+            // Apply subtle shift to floating shapes
+            const shapes = document.querySelectorAll('.shape');
+            shapes.forEach((shape, index) => {
+                const shift = hueShift + (index * 5);
+                shape.style.filter = `hue-rotate(${shift}deg) blur(40px)`;
+            });
+            
+            isMoving = false;
+        }
+    </script>
+</body>
+</html>
